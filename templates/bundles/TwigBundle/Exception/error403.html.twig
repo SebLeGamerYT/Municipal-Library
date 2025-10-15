@@ -1,0 +1,9 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}403 - Accès refusé{% endblock %}
+
+{% block body %}
+<h1>403 - Accès refusé</h1>
+<p>Oups ! Vous n'avez pas les droits nécessaires pour voir cette page.</p>
+<a href="{{ path('app_book_index') }}" class="btn btn-secondary">Retour à l'accueil</a>
+{% endblock %}

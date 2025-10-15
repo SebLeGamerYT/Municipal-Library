@@ -1,8 +1,42 @@
 {% extends 'base.html.twig' %}
 
-{% block title %}New Book{% endblock %}
+{% block title %}Nouveau livre{% endblock %}
 
 {% block body %}
-    <h1>Create new Book</h1>
-    {{ form(form) }}
+<h1>Créer un nouveau livre</h1>
+
+{{ form_start(form) }}
+    <div>
+        {{ form_label(form.title) }}
+        {{ form_widget(form.title) }}
+        {{ form_errors(form.title) }}
+    </div>
+
+    <div>
+        {{ form_label(form.isbn) }}
+        {{ form_widget(form.isbn) }}
+        {{ form_errors(form.isbn) }}
+    </div>
+
+    <div>
+        {{ form_label(form.summary) }}
+        {{ form_widget(form.summary) }}
+        {{ form_errors(form.summary) }}
+    </div>
+
+    <div>
+        {{ form_label(form.publicationYear) }}
+        {{ form_widget(form.publicationYear) }}
+        {{ form_errors(form.publicationYear) }}
+    </div>
+
+    <div>
+        {{ form_label(form.issueDate) }}
+        {{ form_widget(form.issueDate) }}
+        {{ form_errors(form.issueDate) }}
+    </div>
+
+{{ form_end(form) }}
 {% endblock %}
+
+

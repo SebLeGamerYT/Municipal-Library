@@ -1,0 +1,40 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Liste des livres{% endblock %}
+
+{% block body %}
+<h1>Liste des livres</h1>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Titre</th>
+            <th>ISBN</th>
+            <th>Résumé</th>
+            <th>Année de publication</th>
+            <th>Date d'édition</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for book in books %}
+            <tr>
+                <td>{{ book.id }}</td>
+                <td>{{ book.title }}</td>
+                <td>{{ book.isbn }}</td>
+                <td>{{ book.summary }}</td>
+                <td>{{ book.publicationYear }}</td>
+                <td>{{ book.issueDate ? book.issueDate|date('d/m/Y') : 'N/A' }}</td>
+            </tr>
+        {% else %}
+            <tr>
+                <td colspan="6">Aucun livre trouvé.</td>
+            </tr>
+        {% endfor %}
+    </tbody>
+</table>
+
+<a href="{{ path('app_book_new') }}" class="btn btn-primary mt-3">Créer un nouveau livre</a>
+{% endblock %}
+
+

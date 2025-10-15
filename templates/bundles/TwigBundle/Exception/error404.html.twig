@@ -1,0 +1,9 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}404 - Page introuvable{% endblock %}
+
+{% block body %}
+<h1>404 - Page introuvable</h1>
+<p>La page que vous recherchez n'existe pas… ou elle s'est cachée !</p>
+<a href="{{ path('app_book_index') }}" class="btn btn-secondary">Retour à l'accueil</a>
+{% endblock %}

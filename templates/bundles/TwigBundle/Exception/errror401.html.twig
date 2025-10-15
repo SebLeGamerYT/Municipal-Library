@@ -1,0 +1,9 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}401 - Accès non autorisé{% endblock %}
+
+{% block body %}
+<h1>401 - Utilisateur non authentifié</h1>
+<p>Désolé, vous devez être connecté pour accéder à cette page.</p>
+<a href="{{ path('app_login') }}" class="btn btn-primary">Se connecter</a>
+{% endblock %}

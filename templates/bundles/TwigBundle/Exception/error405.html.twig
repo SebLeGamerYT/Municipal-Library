@@ -1,0 +1,9 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}405 - Méthode non autorisée{% endblock %}
+
+{% block body %}
+<h1>405 - Méthode non autorisée</h1>
+<p>Hmm… cette action n’est pas autorisée pour cette route.</p>
+<a href="{{ path('app_book_index') }}" class="btn btn-secondary">Retour à l'accueil</a>
+{% endblock %}
