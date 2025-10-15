@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Municipal library (base de travail)
 
 ## Installation du projet
@@ -44,3 +45,6 @@ symfony server:start
 ```
 
 Dans un navigateur, consulter l'URL : [http://localhost:8000/book/new](http://localhost:8000/book/new).
+=======
+# Municipal-Library
+>>>>>>> c110ce7e9e9d57be97c6c0a69729f02d1f2152c1
